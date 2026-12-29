@@ -37,6 +37,13 @@ This is how two users in a low trust set up swap assets via this without involvi
 
 ## Diagram for the design and architecture of the system.
 
+![System architectural diagram](./escrow_program.png)
+
+##### Operational paths.
+1. *Make Offer:* 1 -> 2 -> 3 -> 4(end)
+2. *Cancel Offer:* 1 -> 5 -> 6 -> 7 -> 8 -> 12(end)
+3. *Take Offer:* 1 -> 5 -> 9 -> 10 -> 11 -> 12(end) 
+
 ## Recommendations.
 - More on building solana programs can be found on, Building Financial Softwares on Solana by Mike Maccana. Get it Here.
 - This can be solved differently by Automated Market Makers(AMMs), offering passive liquidity provision for swaps.
