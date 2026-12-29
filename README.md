@@ -44,7 +44,7 @@ This is how two users in a low trust set up swap assets via this without involvi
 2. *Cancel Offer:* 1 -> 5 -> 6 -> 7 -> 8 -> 12(end)
 3. *Take Offer:* 1 -> 5 -> 9 -> 10 -> 11 -> 12(end) 
 
-## Recommendations.
-- More on building solana programs can be found on, Building Financial Softwares on Solana by Mike Maccana. Get it Here.
+## Recommendations and next steps.
+- More on building solana programs can be found on, Building Financial Softwares on Solana by Mike Maccana. [Get the book Here](https://www.solanabook.org/#get-the-book).
 - This can be solved differently by Automated Market Makers(AMMs), offering passive liquidity provision for swaps.
 - Proprietery Automated Market Maker(PropAMM) a breathrough from the legacy AMMs that offers passive liquidity provision but creates room for toxic flows.
